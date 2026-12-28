@@ -3,10 +3,10 @@ title: Éducation à Madagascar : les enjeux qui comptent pour les établissemen
 description: Achèvement du primaire, enseignants, pilotage, familles : les enjeux de l'éducation à Madagascar vus du terrain, et la place des outils numériques.
 date: 2026-11-05
 image: public/blog/epp-victoire-rasoamanarivo-19-2.jpeg
-image_credit: Source: Unicef
+image_credit: Unicef
 image_credit_url: https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fwww.unicef.org%2Fmadagascar%2Fprogramme%2Feducation&ved=0CBcQjRxqFwoTCOirsPDS8JcDFQAAAAAdAAAAABBo&opi=89978449
 tags: éducation, Madagascar, pilotage, vie scolaire
-status: draft
+status: published
 ---
 
 À Madagascar, près de la moitié de la population a moins de 18 ans. L'éducation est donc un enjeu de société avant d'être un enjeu de gestion. Pourtant, derrière ce constat partagé, la réalité des établissements est faite de situations très différentes : écoles publiques, écoles privées, centres de formation, universités.

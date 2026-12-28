@@ -31,3 +31,10 @@ Dabilio est un SaaS éducatif modulaire. Les établissements commencent gratuite
 
 - Email : hello@dabil.io
 - Site : https://dabil.io
+
+<!-- blog:start -->
+## Blog
+
+- [Blog Dabilio](https://dabil.io/blog/): Articles sur les enjeux de l'éducation à Madagascar.
+- [Éducation à Madagascar : les enjeux qui comptent pour les établissements](https://dabil.io/blog/education-madagascar-enjeux-etablissements.html): Achèvement du primaire, enseignants, pilotage, familles : les enjeux de l'éducation à Madagascar vus du terrain, et la place des outils numériques.
+<!-- blog:end -->
